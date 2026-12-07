@@ -1,0 +1,59 @@
+# Environments (keep .env.example and frontend/.env.example)
+.env
+.env.*
+!.env.example
+
+# Node & Frontend build
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python & Virtual Environments
+venv/
+.venv/
+/env/
+/ENV/
+.Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+develop-eggs/
+downloads/
+/eggs/
+.eggs/
+/lib/
+/lib64/
+/parts/
+/sdist/
+/var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Logs, Testing, Artifacts & Screenshots
+*.log
+.pytest_cache/
+playwright-report/
+test-results/
+artifacts/
+
+# Supabase local temp & git bundles
+supabase/.temp/
+*.bundle
+
+# IDE & Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS Files
+Thumbs.db
+Desktop.ini
+.DS_Store

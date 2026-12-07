@@ -1,0 +1,11 @@
+{
+  "name": "cliciq",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test:e2e": "node tests/test_logged_in_e2e.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1"
+  }
+}
